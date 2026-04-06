@@ -1,0 +1,5 @@
+*.class
+bin/
+.vscode/
+mysql-connector-j-9.5.0/
+mysql-connector-j-9.5.0.jar
